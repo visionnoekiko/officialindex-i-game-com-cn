@@ -1,2 +1,34 @@
-# officialindex-i-game-com-cn
-爱游戏 - https://officialindex-i-game.com.cn
+# 爱游戏 - 官方索引站
+
+欢迎访问 **爱游戏** 官方网站 [https://officialindex-i-game.com.cn](https://officialindex-i-game.com.cn)。  
+这里是游戏爱好者的集中地，提供便捷的游戏资源索引与信息聚合服务。
+
+## 简介
+
+**爱游戏** 致力于为玩家整理优质的游戏相关链接与资讯。通过 [https://officialindex-i-game.com.cn](https://officialindex-i-game.com.cn)，您可以快速找到各类游戏的官方入口、社区讨论、更新动态等内容，省去四处搜寻的麻烦。
+
+## 主要特点
+
+- **集中索引**：汇集多种热门游戏的官方站点与可靠来源，方便一站式浏览。
+- **信息更新**：保持对游戏动态的关注，定期更新索引内容，帮助用户获取最新消息。
+- **简洁易用**：界面清晰，分类明确，无论新手还是资深玩家都能快速上手。
+- **安全可靠**：仅收录经过核实的官方或正规链接，避免用户误入非正规渠道。
+
+## 访问方式
+
+直接通过浏览器访问以下地址即可进入 **爱游戏** 主页：
+
+[https://officialindex-i-game.com.cn](https://officialindex-i-game.com.cn)
+
+无需注册或下载，打开即用。建议将网址加入书签，以便随时查阅。
+
+## 使用提示
+
+- 本站为索引导航类站点，不直接提供游戏下载或运营服务。
+- 部分链接会跳转至第三方平台，请根据自身需求谨慎操作。
+- 如发现链接失效或内容有误，欢迎通过网站内提供的联系方式反馈。
+
+## 关于
+
+**爱游戏** 始终以服务玩家为初衷，努力打造一个干净、实用的游戏信息索引平台。  
+更多详情请访问 [https://officialindex-i-game.com.cn](https://officialindex-i-game.com.cn) 了解。

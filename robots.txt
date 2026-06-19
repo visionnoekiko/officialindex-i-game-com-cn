@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://visionnoekiko.github.io/officialindex-i-game-com-cn/sitemap.xml
