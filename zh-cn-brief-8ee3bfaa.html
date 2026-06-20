@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简明指南 · 彩经网</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #fafaf9;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #1c1917;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem 1rem;
+        }
+
+        .page-wrap {
+            max-width: 720px;
+            width: 100%;
+        }
+
+        /* ===== Hero ===== */
+        .hero {
+            margin-bottom: 3.5rem;
+            padding: 2rem 0 0.5rem;
+            border-bottom: 1px solid #e7e5e4;
+        }
+
+        .hero h1 {
+            font-size: 2.25rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+            margin-bottom: 0.8rem;
+            color: #0c0a09;
+        }
+
+        .hero .sub {
+            font-size: 1.05rem;
+            color: #57534e;
+            max-width: 560px;
+            margin: 0.75rem 0 1.2rem;
+        }
+
+        .hero-meta {
+            font-size: 0.85rem;
+            color: #a8a29e;
+            display: flex;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+            margin-bottom: 0.25rem;
+        }
+
+        .hero-meta span {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        .hero-meta i {
+            font-style: normal;
+            background: #e7e5e4;
+            padding: 0 0.4rem;
+            border-radius: 3px;
+            font-size: 0.75rem;
+        }
+
+        /* ===== 卡片式区块 ===== */
+        .section-card {
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+            padding: 1.8rem 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid #e7e5e4;
+        }
+
+        .section-card h2 {
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: #1c1917;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px dashed #e7e5e4;
+        }
+
+        .section-card p {
+            margin-bottom: 0.9rem;
+            color: #44403c;
+        }
+
+        .section-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-card ul, .section-card ol {
+            padding-left: 1.3rem;
+            margin: 0.6rem 0 0.8rem 0;
+            color: #44403c;
+        }
+
+        .section-card li {
+            margin-bottom: 0.4rem;
+        }
+
+        .section-card strong {
+            font-weight: 500;
+            color: #1c1917;
+        }
+
+        .section-card a {
+            color: #2563eb;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            text-decoration-thickness: 1px;
+            text-decoration-color: #d6d3d1;
+            transition: color 0.15s, text-decoration-color 0.15s;
+        }
+
+        .section-card a:hover {
+            color: #1d4ed8;
+            text-decoration-color: #2563eb;
+        }
+
+        /* 优势区双列 */
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+            margin: 1rem 0 0.2rem;
+        }
+
+        .advantage-item {
+            background: #f5f5f4;
+            border-radius: 12px;
+            padding: 1rem 1.1rem;
+        }
+
+        .advantage-item .title {
+            font-weight: 500;
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+            color: #1c1917;
+        }
+
+        .advantage-item .desc {
+            font-size: 0.9rem;
+            color: #57534e;
+        }
+
+        /* ===== FAQ 摘要 ===== */
+        .faq-item {
+            margin-bottom: 1rem;
+        }
+
+        .faq-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .faq-item .q {
+            font-weight: 500;
+            margin-bottom: 0.2rem;
+            color: #1c1917;
+        }
+
+        .faq-item .a {
+            color: #57534e;
+            font-size: 0.95rem;
+        }
+
+        .faq-more {
+            font-size: 0.9rem;
+            margin-top: 1rem;
+            color: #78716c;
+        }
+
+        /* ===== 底部 ===== */
+        .footer-links {
+            margin-top: 2.5rem;
+            padding: 1.8rem 0 1rem;
+            border-top: 1px solid #e7e5e4;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem 2rem;
+            font-size: 0.9rem;
+            color: #78716c;
+            justify-content: center;
+        }
+
+        .footer-links a {
+            color: #57534e;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.15s;
+        }
+
+        .footer-links a:hover {
+            border-bottom-color: #a8a29e;
+        }
+
+        .fine-print {
+            text-align: center;
+            font-size: 0.8rem;
+            color: #a8a29e;
+            margin-top: 1.8rem;
+            padding-bottom: 1rem;
+        }
+
+        /* ===== 响应式 ===== */
+        @media (max-width: 600px) {
+            body {
+                padding: 1.2rem 0.75rem;
+            }
+
+            .hero h1 {
+                font-size: 1.75rem;
+            }
+
+            .section-card {
+                padding: 1.3rem 1.2rem;
+            }
+
+            .advantage-grid {
+                grid-template-columns: 1fr;
+                gap: 0.9rem;
+            }
+
+            .hero-meta {
+                font-size: 0.8rem;
+                gap: 0.8rem;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrap">
+        <!-- Hero -->
+        <div class="hero">
+            <h1>彩经网 · 简明指南</h1>
+            <div class="sub">
+                关于信息获取与浏览，一份生活化的提醒和索引。让你在需要时，轻松找到靠谱的方向。
+            </div>
+            <div class="hero-meta">
+                <span>📘 日常参考</span>
+                <span>🔗 访问提醒</span>
+                <span><i>更新</i> 2025</span>
+            </div>
+        </div>
+
+        <!-- 说明区：简明指南 + 访问提醒 -->
+        <div class="section-card">
+            <h2>从何处着手</h2>
+            <p>
+                不少朋友初次接触这类站点，会好奇——<strong>从哪里看？该留意什么？</strong> 
+                我们的建议很直接：先放轻松，把它当作一个普通的信息页面来浏览。
+                <a href="https://zh-cn-cjw.com">彩经网</a> 本身并不复杂，结构清晰，内容聚焦。
+            </p>
+            <p>
+                你不需要任何额外操作，也不需要特殊的软件或插件。直接通过浏览器打开即可阅读。页面上的信息以文字为主，偶尔会包含一些数据表格或列表，都非常直观。
+            </p>
+            <p>
+                <strong>访问小提醒：</strong>如果你发现页面加载稍慢，不妨检查一下网络连接，或尝试更换一个主流浏览器（如 Chrome、Edge、Safari）。大多数情况下，移动端和电脑端的体验保持一致。
+            </p>
+        </div>
+
+        <!-- 优势区 -->
+        <div class="section-card">
+            <h2>为什么值得留意</h2>
+            <div class="advantage-grid">
+                <div class="advantage-item">
+                    <div class="title">信息集中</div>
+                    <div class="desc">把相关的内容整合在一个页面，省去反复搜索的时间。</div>
+                </div>
+                <div class="advantage-item">
+                    <div class="title">更新稳定</div>
+                    <div class="desc">内容会跟随实际情况调整，保持参考价值。</div>
+                </div>
+                <div class="advantage-item">
+                    <div class="title">无多余干扰</div>
+                    <div class="desc">没有弹窗、悬浮广告或强制跳转，浏览体验干净。</div>
+                </div>
+                <div class="advantage-item">
+                    <div class="title">适合新手</div>
+                    <div class="desc">页面用词直接，不绕弯子，很快就能找到重点。</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 说明区 / 场景 -->
+        <div class="section-card">
+            <h2>适合在什么场景下使用</h2>
+            <ul>
+                <li><strong>日常查阅：</strong>当你想要快速回顾某个分类的信息，直接打开 <a href="https://zh-cn-cjw.com">彩经网</a> 就可以看到整理好的内容。</li>
+                <li><strong>对比参考：</strong>页面中往往提供多个维度的信息，适合做简单的横向比较。</li>
+                <li><strong>闲暇浏览：</strong>不需要登录或注册，纯粹阅读内容，如同翻阅一本简洁的手册。</li>
+            </ul>
+            <p style="margin-top: 0.6rem;">
+                没有复杂的流程，也没有隐藏的步骤。遇到不明白的地方，多数情况下多读一遍就能理解。
+            </p>
+        </div>
+
+        <!-- FAQ 摘要 -->
+        <div class="section-card">
+            <h2>常见疑问摘要</h2>
+            <div class="faq-item">
+                <div class="q">▸ 页面上的信息可靠吗？</div>
+                <div class="a">内容均经过整理，以客观呈现为主。建议结合自身判断使用，不确定时可多方核实。</div>
+            </div>
+            <div class="faq-item">
+                <div class="q">▸ 是否需要注册账号？</div>
+                <div class="a">完全不需要。直接访问即可阅读全部内容，无需留下任何个人信息。</div>
+            </div>
+            <div class="faq-item">
+                <div class="q">▸ 手机上看排版会乱吗？</div>
+                <div class="a">页面自适应做得不错，在手机、平板和电脑上都能获得一致的阅读体验。</div>
+            </div>
+            <div class="faq-more">
+                更多细节可以实际浏览时体会 —— 第一次去 <a href="https://zh-cn-cjw.com">彩经网</a> 时不必赶，慢慢看。
+            </div>
+        </div>
+
+        <!-- 底部链接与声明 -->
+        <div class="footer-links">
+            <a href="https://zh-cn-cjw.com">彩经网</a>
+            <span style="color: #d6d3d1;">·</span>
+            <span>信息参考页面</span>
+            <span style="color: #d6d3d1;">·</span>
+            <span>日常索引</span>
+        </div>
+        <div class="fine-print">
+            本页为独立介绍，仅提供指引和说明。内容仅供参考，不构成任何建议或承诺。
+        </div>
+    </div>
+</body>
+</html>
